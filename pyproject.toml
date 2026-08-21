@@ -6,11 +6,17 @@ build-backend = "setuptools.build_meta"
 name = "loopnull-music-desktop"
 version = "0.1.1"
 description = "A native desktop player for local music"
+readme = "README.md"
 requires-python = ">=3.12,<3.13"
+license = "MIT"
 dependencies = [
     "PySide6==6.11.1",
     "mutagen==1.48.1",
 ]
+
+[project.urls]
+Homepage = "https://github.com/loopnull-com/loopnull-music-desktop"
+Repository = "https://github.com/loopnull-com/loopnull-music-desktop"
 
 [project.scripts]
 loopnull-music = "native.app:main"

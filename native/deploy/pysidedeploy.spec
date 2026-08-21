@@ -1,7 +1,7 @@
 [app]
 
-# Formal native application deployment. Paths are resolved from the repository
-# root by native.build.build_standalone's isolated source mirror.
+# Formal native application deployment. Relative paths are resolved from the
+# repository root selected by project_dir.
 title = LoopNull Music
 project_dir = ../..
 input_file = native/standalone.py

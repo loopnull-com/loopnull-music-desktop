@@ -1,0 +1,64 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and packaging outputs
+build/
+dist/
+installer-output/
+portable-output/
+*.exe
+*.msi
+*.zip
+*.7z
+
+# Local runtime and user data
+.runtime/
+user-data/
+logs/
+cache/
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Music files never belong in source control
+*.aac
+*.aiff
+*.alac
+*.flac
+*.m4a
+*.mp3
+*.ogg
+*.opus
+*.wav
+*.wma
+
+# Qt and deployment caches
+*.qmlc
+*.jsc
+.qt_for_python/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key

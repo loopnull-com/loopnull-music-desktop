@@ -153,7 +153,7 @@ PageFrame {
             onNoticeRequested: function(message, tone) { page.noticeRequested(message, tone) }
             queryActive: page.queryActive
             emptyTitle: qsTr("曲库中还没有歌曲")
-            emptyDescription: qsTr("可用的内置、用户或临时歌曲会显示在这里。")
+            emptyDescription: qsTr("导入到我的曲库或本次会话中的歌曲会显示在这里。")
             searchEmptyTitle: qsTr("没有找到匹配的歌曲")
             searchEmptyDescription: qsTr("尝试修改搜索关键词或筛选条件")
         }
