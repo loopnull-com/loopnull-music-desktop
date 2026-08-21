@@ -1,0 +1,36 @@
+pragma Singleton
+
+import QtQuick
+
+QtObject {
+    readonly property url brandMark: Qt.resolvedUrl("../../../resources/icons/loopnull-music.png")
+    readonly property url home: Qt.resolvedUrl("../Assets/icons/home.svg")
+    readonly property url songs: Qt.resolvedUrl("../Assets/icons/music.svg")
+    readonly property url library: Qt.resolvedUrl("../Assets/icons/library.svg")
+    readonly property url temporary: Qt.resolvedUrl("../Assets/icons/folder.svg")
+    readonly property url heart: Qt.resolvedUrl("../Assets/icons/heart.svg")
+    readonly property url heartFilled: Qt.resolvedUrl("../Assets/icons/heart-filled.svg")
+    readonly property url recent: Qt.resolvedUrl("../Assets/icons/clock.svg")
+    readonly property url settings: Qt.resolvedUrl("../Assets/icons/settings.svg")
+    readonly property url search: Qt.resolvedUrl("../Assets/icons/search.svg")
+    readonly property url filter: Qt.resolvedUrl("../Assets/icons/filter.svg")
+    readonly property url sort: Qt.resolvedUrl("../Assets/icons/sort.svg")
+    readonly property url play: Qt.resolvedUrl("../Assets/icons/play.svg")
+    readonly property url playDark: Qt.resolvedUrl("../Assets/icons/play-dark.svg")
+    readonly property url pauseDark: Qt.resolvedUrl("../Assets/icons/pause-dark.svg")
+    readonly property url previous: Qt.resolvedUrl("../Assets/icons/previous.svg")
+    readonly property url next: Qt.resolvedUrl("../Assets/icons/next.svg")
+    readonly property url shuffle: Qt.resolvedUrl("../Assets/icons/shuffle.svg")
+    readonly property url repeat: Qt.resolvedUrl("../Assets/icons/repeat.svg")
+    readonly property url volume: Qt.resolvedUrl("../Assets/icons/volume.svg")
+    readonly property url volumeOff: Qt.resolvedUrl("../Assets/icons/volume-off.svg")
+    readonly property url queue: Qt.resolvedUrl("../Assets/icons/queue.svg")
+    readonly property url more: Qt.resolvedUrl("../Assets/icons/more.svg")
+    readonly property url close: Qt.resolvedUrl("../Assets/icons/close.svg")
+    readonly property url trash: Qt.resolvedUrl("../Assets/icons/trash.svg")
+    readonly property url drag: Qt.resolvedUrl("../Assets/icons/drag.svg")
+    readonly property url warning: Qt.resolvedUrl("../Assets/icons/warning.svg")
+    readonly property url check: Qt.resolvedUrl("../Assets/icons/check.svg")
+    readonly property url info: Qt.resolvedUrl("../Assets/icons/info.svg")
+    readonly property url chevronRight: Qt.resolvedUrl("../Assets/icons/chevron-right.svg")
+}
